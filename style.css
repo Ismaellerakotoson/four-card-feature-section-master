@@ -1,0 +1,93 @@
+:root {
+  /* Primary */
+  --color-Red: hsl(0, 78%, 62%);
+  --color-Cyan: hsl(180, 62%, 55%);
+  --color-Orange: hsl(34, 97%, 64%);
+  --color-Blue: hsl(212, 86%, 64%);
+
+  /* Neutral */
+  --color-Grey-500: hsl(234, 12%, 34%);
+  --color-Grey-400: hsl(212, 6%, 44%);
+  --color-white: hsl(0, 0%, 100%);
+}
+body {
+  background-color: var(--color-white);
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9375rem;
+  min-height: 100vh;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  color: var(--color-Grey-400);
+  padding: 3rem;
+}
+.description {
+  margin: auto;
+  max-width: calc(30rem);
+}
+h1 {
+  margin: 0rem;
+}
+.heading--light {
+  font-weight: 200;
+  color: var(--color-Grey-500);
+}
+.heading {
+  font-weight: 600;
+}
+.card {
+  margin-block-start: calc(3rem);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-inline: auto;
+}
+.card-item {
+  max-width: calc(30rem);
+  background-color: white;
+  padding: calc(1.5rem);
+  box-shadow: 0 0.25rem 0.625rem rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  text-align: left;
+}
+.card-item > div:first-child {
+  max-width: calc(20rem);
+}
+.card-item > div:last-child {
+  display: flex;
+  justify-content: flex-end;
+}
+.job-title {
+  margin: 0rem;
+}
+.first {
+  border-top: 0.25rem solid var(--color-Cyan);
+}
+.second {
+  border-top: 0.25rem solid var(--color-Red);
+}
+.third {
+  border-top: 0.25rem solid var(--color-Orange);
+}
+.forth {
+  border-top: 0.25rem solid var(--color-Blue);
+}
+.two-items {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+@media (min-width: 48rem) {
+  .card {
+    max-width: calc(70rem);
+    margin: calc(3rem) auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    justify-content: center;
+  }
+}
